@@ -1,0 +1,13 @@
+# Compiled executables
+*.exe
+student_records
+student_records.exe
+
+# Runtime data (may contain personal/sample records)
+students.txt
+
+# IDE / OS files
+.vscode/
+*.suo
+*.user
+.DS_Store
