@@ -56,7 +56,7 @@ Student-Record-Management-System/
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/iampratikx/Student-Record-Management-System.git
 ```
 
 ### 2. Navigate to the Project Directory
